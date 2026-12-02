@@ -1,0 +1,308 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akash S - Bio-data</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .bio-page {
+            max-width: 950px;
+            margin: 35px auto;
+            padding: 25px;
+        }
+
+        .bio-page * {
+            box-sizing: border-box;
+        }
+
+        .bio-header {
+            background: linear-gradient(135deg, #183153, #456b91);
+            color: white;
+            text-align: center;
+            padding: 35px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+        }
+
+        .bio-header img {
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid white;
+            margin-bottom: 15px;
+        }
+
+        .bio-header h1 {
+            font-size: 30px;
+            margin-bottom: 10px;
+        }
+
+        .bio-header p {
+            margin: 5px;
+        }
+
+        .bio-card {
+            background: white;
+            padding: 25px;
+            margin-top: 22px;
+            border-radius: 12px;
+            border-left: 5px solid #24476b;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.07);
+        }
+
+        .bio-card h2 {
+            color: #183153;
+            font-size: 23px;
+            margin-bottom: 18px;
+        }
+
+        .bio-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .bio-table th {
+            background: #eaf1f8;
+            color: #183153;
+            text-align: left;
+            width: 35%;
+            padding: 14px;
+            border: 1px solid #dce4ed;
+        }
+
+        .bio-table td {
+            padding: 14px;
+            border: 1px solid #dce4ed;
+            color: #444;
+        }
+
+        .bio-table tr:hover {
+            background: #f4f7fb;
+        }
+
+        .bio-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .bio-list li {
+            padding: 12px 15px;
+            margin: 10px 0;
+            background: #eaf1f8;
+            border-radius: 7px;
+            color: #183153;
+        }
+
+        .bio-contact p {
+            padding: 10px 0;
+            color: #444;
+            border-bottom: 1px solid #eee;
+        }
+
+        .bio-declaration {
+            line-height: 1.8;
+            color: #444;
+            font-style: italic;
+        }
+
+        .signature {
+            text-align: right;
+            margin-top: 35px;
+            color: #183153;
+            font-weight: bold;
+        }
+
+        .bio-print {
+            display: block;
+            margin: 25px auto;
+            padding: 13px 30px;
+            background: #183153;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .bio-print:hover {
+            background: #456b91;
+        }
+
+        @media(max-width: 600px) {
+            .bio-page {
+                padding: 12px;
+            }
+
+            .bio-header {
+                padding: 25px 15px;
+            }
+
+            .bio-table th,
+            .bio-table td {
+                padding: 9px;
+                font-size: 13px;
+            }
+        }
+
+        @media print {
+            nav, footer, .bio-print {
+                display: none;
+            }
+
+            .bio-page {
+                margin: 0;
+                max-width: 100%;
+            }
+
+            .bio-card {
+                box-shadow: none;
+                break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="resume.html">Resume</a>
+        <a href="biodata.html">Bio-data</a>
+    </nav>
+
+    <main class="bio-page">
+
+        <!-- Profile Header -->
+        <section class="bio-header">
+
+            <img src="myimages/myphoto.jpeg" alt="Akash Profile Photo">
+
+            <h1>MY BIO-DATA</h1>
+
+            <p><strong>AKASH S</strong></p>
+            <p>Mysore, Karnataka</p>
+
+        </section>
+
+        <!-- Personal Information -->
+        <section class="bio-card">
+
+            <h2>Personal Information</h2>
+
+            <table class="bio-table">
+
+                <tr>
+                    <th>Full Name</th>
+                    <td>Akash S</td>
+                </tr>
+
+                <tr>
+                    <th>Date of Birth</th>
+                    <td>03/06/2006</td>
+                </tr>
+
+                <tr>
+                    <th>Gender</th>
+                    <td>Male</td>
+                </tr>
+
+                <tr>
+                    <th>Nationality</th>
+                    <td>Indian</td>
+                </tr>
+
+                <tr>
+                    <th>Languages Known</th>
+                    <td>Kannada, English, Hindi</td>
+                </tr>
+
+                <tr>
+                    <th>Marital Status</th>
+                    <td>Single</td>
+                </tr>
+
+                <tr>
+                    <th>Address</th>
+                    <td>Mysore, Karnataka</td>
+                </tr>
+
+            </table>
+
+        </section>
+
+        <!-- Educational Details -->
+        <section class="bio-card">
+
+            <h2>Educational Details</h2>
+
+            <ul class="bio-list">
+                <li>SSLC - Morarji Desai Residential School</li>
+                <li>PUC - Minority Navodaya Residential PU College</li>
+                <li>Degree - Rajeev Institute of Technology</li>
+            </ul>
+
+        </section>
+
+        <!-- Hobbies -->
+        <section class="bio-card">
+
+            <h2>Hobbies & Interests</h2>
+
+            <ul class="bio-list">
+                <li>Reading Books</li>
+                <li>Playing Sports</li>
+                <li>Listening to Music</li>
+                <li>Learning New Technologies</li>
+            </ul>
+
+        </section>
+
+        <!-- Contact Information -->
+        <section class="bio-card bio-contact">
+
+            <h2>Contact Information</h2>
+
+            <p><strong>Email:</strong> Thedemon036@gmail.com</p>
+
+            <p><strong>Phone:</strong> +91 6360809126</p>
+
+            <p><strong>Location:</strong> Mysore, Karnataka</p>
+
+        </section>
+
+        <!-- Declaration -->
+        <section class="bio-card">
+
+            <h2>Declaration</h2>
+
+            <p class="bio-declaration">
+                I hereby declare that the information
+                provided above is true and correct to
+                the best of my knowledge and belief.
+            </p>
+
+            <div class="signature">
+                <p>Signature</p>
+                <p>Akash S</p>
+            </div>
+
+        </section>
+
+        <button class="bio-print" onclick="window.print()">
+            Print Bio-data
+        </button>
+
+    </main>
+
+    <footer>
+        <p>Copyright 2026 My Website</p>
+    </footer>
+
+</body>
+</html>

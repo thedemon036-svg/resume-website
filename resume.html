@@ -1,0 +1,294 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akash S - Resume</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .resume-page {
+            max-width: 1000px;
+            margin: 35px auto;
+            padding: 25px;
+        }
+
+        .resume-page * {
+            box-sizing: border-box;
+        }
+
+        .resume-hero {
+            background: linear-gradient(135deg, #183153, #456b91);
+            color: white;
+            padding: 35px;
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+        }
+
+        .resume-hero img {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid white;
+        }
+
+        .resume-hero h1 {
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+
+        .resume-hero p {
+            margin: 7px 0;
+        }
+
+        .resume-card {
+            background: white;
+            padding: 25px;
+            margin-top: 22px;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.07);
+            border-left: 5px solid #24476b;
+        }
+
+        .resume-card h2 {
+            color: #183153;
+            margin-bottom: 18px;
+            font-size: 23px;
+        }
+
+        .resume-card p {
+            line-height: 1.8;
+            color: #444;
+        }
+
+        .education-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .education-table th {
+            background: #183153;
+            color: white;
+            padding: 13px;
+        }
+
+        .education-table td {
+            padding: 13px;
+            border: 1px solid #ddd;
+        }
+
+        .education-table tr:nth-child(even) {
+            background: #eef3f8;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+        }
+
+        .skill {
+            background: #eaf1f8;
+            color: #183153;
+            padding: 15px;
+            text-align: center;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .skill:hover {
+            background: #183153;
+            color: white;
+            transform: translateY(-4px);
+        }
+
+        .achievement-list {
+            padding-left: 22px;
+            line-height: 2;
+            color: #444;
+        }
+
+        .declaration {
+            font-style: italic;
+        }
+
+        .resume-print {
+            display: block;
+            margin: 25px auto;
+            padding: 13px 30px;
+            background: #183153;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .resume-print:hover {
+            background: #456b91;
+        }
+
+        @media(max-width: 650px) {
+            .resume-hero {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .skills-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .resume-page {
+                padding: 12px;
+            }
+
+            .education-table th,
+            .education-table td {
+                padding: 7px;
+                font-size: 13px;
+            }
+        }
+
+        @media print {
+            nav, footer, .resume-print {
+                display: none;
+            }
+
+            .resume-page {
+                margin: 0;
+                max-width: 100%;
+            }
+
+            .resume-card {
+                box-shadow: none;
+                break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="resume.html">Resume</a>
+        <a href="biodata.html">Bio-data</a>
+    </nav>
+
+    <main class="resume-page">
+
+        <section class="resume-hero">
+
+            <img src="myimages/myphoto.jpeg" alt="Akash Profile Photo">
+
+            <div>
+                <h1>AKASH S</h1>
+                <p>Computer Science Engineer</p>
+                <p>Email: Thedemon036@gmail.com</p>
+                <p>Phone: +91 6360809126</p>
+                <p>Address: Mysore, Karnataka</p>
+            </div>
+
+        </section>
+
+        <section class="resume-card">
+            <h2>Career Objective</h2>
+
+            <p>
+                To obtain a challenging position where I can
+                improve my knowledge, develop my skills and
+                contribute to the growth of an organization.
+            </p>
+        </section>
+
+        <section class="resume-card">
+            <h2>Educational Qualifications</h2>
+
+            <table class="education-table">
+
+                <tr>
+                    <th>Qualification</th>
+                    <th>Institution</th>
+                    <th>Year</th>
+                    <th>Percentage</th>
+                </tr>
+
+                <tr>
+                    <td>SSLC</td>
+                    <td>Morarji Desai Residential School</td>
+                    <td>2021</td>
+                    <td>81.28%</td>
+                </tr>
+
+                <tr>
+                    <td>PUC</td>
+                    <td>Minority Navodaya Residential PU College</td>
+                    <td>2023</td>
+                    <td>84.5%</td>
+                </tr>
+
+                <tr>
+                    <td>Degree</td>
+                    <td>Rajeev Institute of Technology</td>
+                    <td>2026</td>
+                    <td>75%</td>
+                </tr>
+
+            </table>
+        </section>
+
+        <section class="resume-card">
+            <h2>Technical Skills</h2>
+
+            <div class="skills-grid">
+                <div class="skill">HTML</div>
+                <div class="skill">CSS</div>
+                <div class="skill">JavaScript</div>
+                <div class="skill">Python</div>
+                <div class="skill">Database Management</div>
+                <div class="skill">Data Structures</div>
+                <div class="skill">C Programming</div>
+            </div>
+
+        </section>
+
+        <section class="resume-card">
+            <h2>Achievements</h2>
+
+            <ul class="achievement-list">
+                <li>Participated in technical events</li>
+                <li>Completed academic projects</li>
+                <li>Participated in workshops</li>
+            </ul>
+
+        </section>
+
+        <section class="resume-card">
+            <h2>Declaration</h2>
+
+            <p class="declaration">
+                I hereby declare that the above information
+                is true to the best of my knowledge.
+            </p>
+        </section>
+
+        <button class="resume-print" onclick="window.print()">
+            Print Resume
+        </button>
+
+    </main>
+
+    <footer>
+        <p>Copyright 2026 My Website</p>
+    </footer>
+
+</body>
+</html>
